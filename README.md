@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Syakir 👋
 
-<!--
-**syakirazh/syakirazh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Beginner developer and cybersecurity enthusiast from Malaysia 🇲🇾
 
-Here are some ideas to get you started:
+## 💻 Currently Learning
+- Flutter & Dart
+- Cybersecurity fundamentals
+- Networking & OSINT
+- ESP32 & Arduino projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- Flutter
+- Dart
+- Python
+- Git & GitHub
+- Android Studio
+- VS Code
+
+## 🎯 Goals
+- Build useful projects
+- Improve coding skills
+- Learn ethical hacking & security
+- Grow as a developer
+
+> Learning step by step ⚡
