@@ -6,15 +6,11 @@ Beginner developer and cybersecurity enthusiast from Malaysia 🇲🇾
 - Flutter & Dart
 - Cybersecurity fundamentals
 - Networking & OSINT
-- ESP32 & Arduino projects
 
 ## 🛠️ Tools & Technologies
-- Flutter
-- Dart
+- Flutter&  Dart
 - Python
-- Git & GitHub
 - Android Studio
-- VS Code
 
 ## 🎯 Goals
 - Build useful projects
